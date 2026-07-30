@@ -1,0 +1,343 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+}
+
+/* =========================
+   GENERAL
+========================= */
+
+.container {
+    width: 770px;
+    max-width: calc(100% - 40px);
+    margin: 0 auto;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.hero {
+    background-color: #1f2937;
+    color: white;
+    height: 403px;
+}
+
+.navbar {
+    height: 70px;
+}
+
+.nav-container {
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+    height: 333px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text {
+    width: 365px;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+    line-height: 1.05;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    color: #d1d5db;
+    font-size: 14px;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #3882f6;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 7px 27px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.hero-image {
+    width: 393px;
+    height: 179px;
+
+    background-color: #6b7280;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 14px;
+}
+
+
+/* =========================
+   INFORMATION
+========================= */
+
+.information {
+    height: 375px;
+    background-color: white;
+
+    padding-top: 36px;
+}
+
+.information h2 {
+    text-align: center;
+
+    font-size: 27px;
+    font-weight: 700;
+
+    margin-bottom: 36px;
+}
+
+.cards {
+    width: 615px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    width: 126px;
+    text-align: left;
+}
+
+.card-image {
+    width: 126px;
+    height: 126px;
+
+    border: 3px solid #3882f6;
+    border-radius: 11px;
+
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #4b5563;
+    font-size: 13px;
+    line-height: 1.15;
+
+    text-align: left;
+}
+
+
+/* =========================
+   QUOTE
+========================= */
+
+.quote-section {
+    height: 324px;
+
+    background-color: #e5e7eb;
+
+    display: flex;
+    align-items: center;
+}
+
+.quote-container {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.quote {
+    font-size: 26px;
+    font-style: italic;
+    font-weight: 300;
+
+    line-height: 1.2;
+
+    color: #1f2937;
+}
+
+.author {
+    text-align: right;
+
+    margin-top: 5px;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   CALL TO ACTION
+========================= */
+
+.cta-section {
+    height: 263px;
+
+    display: flex;
+    align-items: center;
+}
+
+.cta {
+    width: 770px;
+    height: 113px;
+
+    margin: 0 auto;
+
+    background-color: #3882f6;
+
+    border-radius: 5px;
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 90px;
+}
+
+.cta-text h3 {
+    font-size: 17px;
+    margin-bottom: 2px;
+}
+
+.cta-text p {
+    font-size: 13px;
+}
+
+.cta button {
+    border: 2px solid white;
+
+    border-radius: 6px;
+
+    padding: 6px 26px;
+
+    background-color: transparent;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    height: 76px;
+
+    background-color: #1f2937;
+
+    color: #e5e7eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+    .hero {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 15px;
+    }
+
+    .hero-content {
+        height: auto;
+        flex-direction: column;
+        gap: 30px;
+        padding-top: 50px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .cards {
+        width: 90%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .information {
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .quote-section {
+        height: auto;
+        padding: 70px 20px;
+    }
+
+    .quote-container {
+        width: 100%;
+    }
+
+    .cta-section {
+        padding: 40px 20px;
+        height: auto;
+    }
+
+    .cta {
+        width: 100%;
+        padding: 25px;
+    }
+}
